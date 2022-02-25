@@ -1,13 +1,11 @@
 ### 新人必做
 1. 修改微信群昵称：改成自己的姓名 。
 
-2. 学习本repo中的wiki，快速了解管理要求；参考：[项目组日常管理说明](https://github.com/plctlab/openEuler-riscv/wiki/%E9%A1%B9%E7%9B%AE%E7%BB%84%E6%97%A5%E5%B8%B8%E7%AE%A1%E7%90%86%E8%AF%B4%E6%98%8E) 。
+2. 完成gitee注册；并完成[openeuler开源社区CLA签署](https://github.com/plctlab/openEuler-riscv/blob/main/quicklystartbuild/sign-gitee-CLA.md)
 
-3. 完成gitee注册；并完成[openeuler开源社区CLA签署](https://github.com/plctlab/openEuler-riscv/blob/main/quicklystartbuild/sign-gitee-CLA.md)
+3. [openEuler RISC-V](https://gitee.com/openeuler/RISC-V)和[工作流程](https://github.com/plctlab/openEuler-riscv/blob/main/quicklystartbuild/workflow-for-build-a-package.md)
 
-4. [openEuler RISC-V](https://gitee.com/openeuler/RISC-V)和[工作流程](https://github.com/plctlab/openEuler-riscv/blob/main/quicklystartbuild/workflow-for-build-a-package.md)
-
-5. 开始修包：你可能需要阅读 [How do I know which package need to fix](https://github.com/isrc-cas/tarsier-oerv/wiki/How-do-I-know-which-package-need-to-fix)
+4. 开始修包：你可能需要阅读 [How do I know which package need to fix](https://github.com/isrc-cas/tarsier-oerv/wiki/How-do-I-know-which-package-need-to-fix)
 
 
 
