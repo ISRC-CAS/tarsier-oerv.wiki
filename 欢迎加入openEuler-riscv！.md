@@ -3,13 +3,11 @@
 
 2. 学习本repo中的wiki，快速了解管理要求；参考：[项目组日常管理说明](https://github.com/plctlab/openEuler-riscv/wiki/%E9%A1%B9%E7%9B%AE%E7%BB%84%E6%97%A5%E5%B8%B8%E7%AE%A1%E7%90%86%E8%AF%B4%E6%98%8E) 。
 
-3. 完成github注册，修改github name为姓名拼音全拼。
+3. 完成gitee注册；并完成[openeuler开源社区CLA签署](https://github.com/plctlab/openEuler-riscv/blob/main/quicklystartbuild/sign-gitee-CLA.md)
 
-4. 完成gitee注册；并完成[openeuler开源社区CLA签署](https://github.com/plctlab/openEuler-riscv/blob/main/quicklystartbuild/sign-gitee-CLA.md)
+4. 了解[工作流程](https://github.com/plctlab/openEuler-riscv/blob/main/quicklystartbuild/workflow-for-build-a-package.md)
 
-6. 了解[工作流程](https://github.com/plctlab/openEuler-riscv/blob/main/quicklystartbuild/workflow-for-build-a-package.md)
-
-7. 开始修包：你可能需要阅读 [How do I know which package need to fix](https://github.com/isrc-cas/tarsier-oerv/wiki/How-do-I-know-which-package-need-to-fix)
+5. 开始修包：你可能需要阅读 [How do I know which package need to fix](https://github.com/isrc-cas/tarsier-oerv/wiki/How-do-I-know-which-package-need-to-fix)
 
 
 
