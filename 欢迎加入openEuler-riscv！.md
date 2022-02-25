@@ -5,7 +5,7 @@
 
 3. 完成gitee注册；并完成[openeuler开源社区CLA签署](https://github.com/plctlab/openEuler-riscv/blob/main/quicklystartbuild/sign-gitee-CLA.md)
 
-4. 了解[工作流程](https://github.com/plctlab/openEuler-riscv/blob/main/quicklystartbuild/workflow-for-build-a-package.md)
+4. [openEuler RISC-V](https://gitee.com/openeuler/RISC-V)和[工作流程](https://github.com/plctlab/openEuler-riscv/blob/main/quicklystartbuild/workflow-for-build-a-package.md)
 
 5. 开始修包：你可能需要阅读 [How do I know which package need to fix](https://github.com/isrc-cas/tarsier-oerv/wiki/How-do-I-know-which-package-need-to-fix)
 
