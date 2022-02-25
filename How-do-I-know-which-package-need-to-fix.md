@@ -22,6 +22,7 @@
    操作参考[修包工作流程](https://gitee.com/openeuler/RISC-V/blob/master/doc/newbie/workflow-for-build-a-package.md) 文档。
 
    
+   在[pkgs_verinfo](https://docs.qq.com/sheet/DUGNPekJQY1RLQ3RG?tab=BB08J2 )文档其它标签页中，我们提供了更多的信息帮助了解包的情况，参考：https://github.com/isrc-cas/tarsier-oerv/wiki/how-to-read-pkgs_verinfo
 
 4. 验证阶段：
 
